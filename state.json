@@ -343,8 +343,8 @@
       "thresholdMinutes": 1445
     }
   },
-  "lastPollIso": "2026-12-04T09:15:26.628484+00:00",
-  "lastPollOk": true,
-  "lastPollNote": "Matched heartbeats for: dsp1_wug, sdc_b_sq01, sg_ccg_thru_sq, sg_ccg_via_sp, sp1_ccg_a.",
+  "lastPollIso": "2026-12-04T09:30:34.285017+00:00",
+  "lastPollOk": false,
+  "lastPollNote": "Telegram fetch failed: <urlopen error [Errno 104] Connection reset by peer>",
   "lastUpdateId": 386366034
 }
