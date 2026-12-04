@@ -309,7 +309,7 @@
     "sp2_sms_gw1": {
       "label": "[DC] SP2_SMS_GW1",
       "network": "Network 10 \u2013 X SQ GW1 at SP2",
-      "lastSeenIso": "2026-12-04T13:00:25+00:00",
+      "lastSeenIso": "2026-12-04T14:00:16+00:00",
       "lastKnownStatus": "up",
       "intervalMinutes": 60,
       "thresholdMinutes": 65,
@@ -343,8 +343,8 @@
       "thresholdMinutes": 1445
     }
   },
-  "lastPollIso": "2026-12-04T13:45:38.331460+00:00",
-  "lastPollOk": false,
-  "lastPollNote": "Telegram fetch failed: <urlopen error [Errno 104] Connection reset by peer>",
-  "lastUpdateId": 386366044
+  "lastPollIso": "2026-12-04T14:00:42.283650+00:00",
+  "lastPollOk": true,
+  "lastPollNote": "Matched heartbeats for: sp2_sms_gw1.",
+  "lastUpdateId": 386366045
 }
