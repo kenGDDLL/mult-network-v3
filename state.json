@@ -343,8 +343,8 @@
       "thresholdMinutes": 1445
     }
   },
-  "lastPollIso": "2026-12-08T02:30:44.646317+00:00",
+  "lastPollIso": "2026-12-08T02:45:32.147071+00:00",
   "lastPollOk": true,
-  "lastPollNote": "Matched heartbeats for: ce_wug01.",
+  "lastPollNote": "No new heartbeats this cycle.",
   "lastUpdateId": 386366277
 }
