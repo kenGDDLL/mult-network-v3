@@ -309,7 +309,7 @@
     "sp2_sms_gw1": {
       "label": "[DC] SP2_SMS_GW1",
       "network": "Network 10 \u2013 X SQ GW1 at SP2",
-      "lastSeenIso": "2026-12-16T18:00:21+00:00",
+      "lastSeenIso": "2026-12-16T19:00:23+00:00",
       "lastKnownStatus": "up",
       "intervalMinutes": 60,
       "thresholdMinutes": 65,
@@ -343,8 +343,8 @@
       "thresholdMinutes": 1445
     }
   },
-  "lastPollIso": "2026-12-16T19:01:11.186814+00:00",
-  "lastPollOk": false,
-  "lastPollNote": "Telegram fetch failed: <urlopen error [Errno 101] Network is unreachable>",
-  "lastUpdateId": 386367076
+  "lastPollIso": "2026-12-16T19:15:29.813802+00:00",
+  "lastPollOk": true,
+  "lastPollNote": "Matched heartbeats for: sp2_sms_gw1.",
+  "lastUpdateId": 386367077
 }
