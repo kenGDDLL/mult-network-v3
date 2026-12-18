@@ -343,8 +343,8 @@
       "thresholdMinutes": 1445
     }
   },
-  "lastPollIso": "2026-12-18T12:45:32.235451+00:00",
-  "lastPollOk": false,
-  "lastPollNote": "Telegram fetch failed: <urlopen error [Errno 104] Connection reset by peer>",
-  "lastUpdateId": 386367237
+  "lastPollIso": "2026-12-18T12:54:38.821873+00:00",
+  "lastPollOk": true,
+  "lastPollNote": "No new heartbeats this cycle.",
+  "lastUpdateId": 386367240
 }
