@@ -148,7 +148,7 @@
       "label": "SG CCG via SP",
       "network": "Network 1 \u2013 Cloud A WUG at HQ > SG_CCG (Default NMS routing)",
       "lastSeenIso": "2026-12-17T09:05:05+00:00",
-      "lastKnownStatus": "up",
+      "lastKnownStatus": "down",
       "intervalMinutes": 1440,
       "thresholdMinutes": 1445,
       "expectedSchedule": "~17:05 daily"
@@ -175,7 +175,7 @@
       "label": "DSP1 WUG [ITI001]",
       "network": "Network 2 \u2013 Cloud B WUG at SP1 > SP1_SQ",
       "lastSeenIso": "2026-12-17T09:05:31+00:00",
-      "lastKnownStatus": "up",
+      "lastKnownStatus": "down",
       "intervalMinutes": 1440,
       "thresholdMinutes": 1445,
       "expectedSchedule": "~17:05 daily"
@@ -343,8 +343,8 @@
       "thresholdMinutes": 1445
     }
   },
-  "lastPollIso": "2026-12-18T09:01:06.304621+00:00",
-  "lastPollOk": true,
-  "lastPollNote": "Matched heartbeats for: bv_sms_gw2, ca_wug, sdc_a_sq01, sm_sp1_wug01, sp2_sms_gw1, sp2_sms_gw2.",
+  "lastPollIso": "2026-12-18T09:15:31.907426+00:00",
+  "lastPollOk": false,
+  "lastPollNote": "Telegram fetch failed: <urlopen error [Errno 104] Connection reset by peer>",
   "lastUpdateId": 386367230
 }
