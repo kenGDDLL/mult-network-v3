@@ -343,8 +343,8 @@
       "thresholdMinutes": 1445
     }
   },
-  "lastPollIso": "2026-12-22T00:15:43.154941+00:00",
+  "lastPollIso": "2026-12-22T00:30:43.521372+00:00",
   "lastPollOk": true,
-  "lastPollNote": "Matched heartbeats for: sg_ccg_thru_sq.",
+  "lastPollNote": "No new heartbeats this cycle.",
   "lastUpdateId": 386367507
 }
