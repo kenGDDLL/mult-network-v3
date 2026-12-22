@@ -343,8 +343,8 @@
       "thresholdMinutes": 1445
     }
   },
-  "lastPollIso": "2026-12-22T01:15:32.023965+00:00",
+  "lastPollIso": "2026-12-22T01:30:45.100231+00:00",
   "lastPollOk": true,
   "lastPollNote": "No new heartbeats this cycle.",
-  "lastUpdateId": 386367508
+  "lastUpdateId": 386367510
 }
