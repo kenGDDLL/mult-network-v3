@@ -343,8 +343,8 @@
       "thresholdMinutes": 1445
     }
   },
-  "lastPollIso": "2026-12-29T16:15:34.241009+00:00",
+  "lastPollIso": "2026-12-29T16:31:00.158913+00:00",
   "lastPollOk": true,
-  "lastPollNote": "Matched heartbeats for: sdc_a_sq01, sg_ccg_thru_sq, sm_sp1_wug01, sp2_sms_gw1.",
-  "lastUpdateId": 386368065
+  "lastPollNote": "No new heartbeats this cycle.",
+  "lastUpdateId": 386368067
 }
